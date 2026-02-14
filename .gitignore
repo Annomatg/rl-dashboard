@@ -1,0 +1,27 @@
+# Node
+node_modules/
+dist/
+.vite/
+
+# Python
+__pycache__/
+*.py[codz]
+*$py.class
+.pytest_cache/
+venv/
+
+# Test artifacts
+test-results/
+playwright-report/
+.playwright-mcp
+
+# Databases (generated)
+*.db
+
+# IDE
+.vs/
+.idea/
+*.swp
+
+# Claude
+.claude/settings.local.json

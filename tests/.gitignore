@@ -1,0 +1,19 @@
+# Test artifacts
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Coverage reports
+htmlcov/
+.coverage
+coverage.xml
+
+# Playwright artifacts
+playwright-report/
+test-results/
+*.png
+*.jpg
+*.webm
+
+# Temporary test data
+*.tmp
