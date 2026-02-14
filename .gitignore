@@ -1,27 +1,60 @@
-# Node
-node_modules/
-dist/
-.vite/
-
-# Python
-__pycache__/
-*.py[codz]
-*$py.class
-.pytest_cache/
+# Python virtual environment
 venv/
+env/
+.venv/
 
-# Test artifacts
-test-results/
-playwright-report/
-.playwright-mcp
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
 
-# Databases (generated)
-*.db
+# Training artifacts
+logs/
+models/
+*.zip
+*.onnx
+*.pkl
+*.png
+*.json
+
+# Tensorboard
+events.out.tfevents.*
 
 # IDE
-.vs/
+.vscode/
 .idea/
 *.swp
+*.swo
+*~
 
-# Claude
-.claude/settings.local.json
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# DB
+*.db-journal
+
+# E2E Tests
+playwright-report/
+test-results/
+
+# .NET build artifacts
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.ilk
+*.log
+*.pdb
+*.exe
+*.dll
+*.xml
+*.runtimeconfig.json
+*.deps.json
